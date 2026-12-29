@@ -62,7 +62,7 @@ main (int argc, char **argv)
   size_t cap = FBUF_CAP;
   size_t size = 0;
   char *fcont = sfmalloc (cap * sizeof (char));
-  char c;
+  int c;
 
   while ((c = fgetc (fptr)) != EOF)
     {
